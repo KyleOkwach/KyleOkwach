@@ -16,7 +16,7 @@
 
 ## 🛠️ Tech stack
 
-<img src="https://skillicons.dev/icons?i=rust,cpp,dotnet,java,spring,nextjs,ts,js,laravel,flutter,py" alt="Rust, C++, .NET, Java, Spring Boot, Next.js, TypeScript, JavaScript, Laravel, Flutter, Python" />
+<img src="https://skillicons.dev/icons?i=rust,cpp,wasm,dotnet,java,spring,nextjs,svelte,ts,js,laravel,flutter,py" alt="Rust, C++, WebAssembly, .NET, Java, Spring Boot, Next.js, SvelteKit, TypeScript, JavaScript, Laravel, Flutter, Python" />
 
 ## 🚀 Featured project
 
